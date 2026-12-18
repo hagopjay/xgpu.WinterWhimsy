@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE X3D PUBLIC "ISO//Web3D//DTD X3D 4.0//EN" "https://www.web3d.org/specifications/x3d-4.0.dtd">
+<X3D profile="Immersive" version="4.0" xmlns:xsd="http://www.w3.org/2001/XMLSchema-instance" xsd:noNamespaceSchemaLocation="https://www.web3d.org/specifications/x3d-4.0.xsd">
+  <head>
+    <meta name="title" content="centuries-old european village square, evening, winter, snow"/>
+    <meta name="generator" content="reconstructed for the x3d.wgpu web demo (web/village); meshes are placeholders, see web/village/README.md"/>
+  </head>
+  <Scene>
+    <WorldInfo title="centuries-old european village square, evening, winter, snow" info='"Licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) license. " "Music (Pixabay, sonican / cyberwave): sonican-nordic-choir-loop-633615.mp3, sonican-holiday-swing-upbeat-christmas-jazz-loop-645900.mp3, cyberwave-orchestra-north-pole-magical-mysterious-christmas-music-loop-250748.mp3."'/>
+    <Background groundColor="0.16 0.15 0.2, 0.09 0.09 0.13, 0.04 0.04 0.07" groundAngle="0 0.6 1.5708" skyColor="0.03 0.05 0.13, 0.1 0.14 0.3, 0.36 0.29 0.36, 0.55 0.4 0.35" skyAngle="0 0.4 1.1 1.5708"/>
+    <Fog fogType="LINEAR" visibility="306.1" color="0.34 0.31 0.38"/>
+    <NavigationInfo type='"FLY" "WALK" "EXAMINE"' transitionType='"LINEAR"' transitionTime="1.2" visibilityLimit="0"/>
+<Viewpoint DEF="default" position="13.5 1.8 18.5" orientation="0.06676 0.9975 -0.02177 0.6319" fieldOfView="0.98" description="Village square"/>
+<Viewpoint DEF="vp_area_1" position="-15 2.6 15" orientation="-0.00569 -1 -0.002357 0.7854" fieldOfView="0.98" description="Square from the north-west"/>
+<Viewpoint DEF="vp_area_2" position="17 3.4 -13" orientation="-0.01038 0.9997 0.02101 2.224" fieldOfView="0.98" description="Square from the north-east"/>
+<Viewpoint DEF="vp_area_5" position="-19 2.2 -3" orientation="-0.003659 -1 -0.004632 1.805" fieldOfView="0.98" description="From the west lane"/>
+<Viewpoint DEF="vp_area_4" position="19 2 5" orientation="0 1 -0 1.429" fieldOfView="0.98" description="From the east lane"/>
+<Viewpoint DEF="vp_roof_1" position="-6 13.5 9" orientation="-0.7323 -0.6214 -0.2784 1.098" fieldOfView="0.98" description="Over the rooftops"/>
+<Viewpoint DEF="vp_area_3" position="-7 1.7 -19" orientation="0.002202 -0.9999 0.01234 2.789" fieldOfView="0.98" description="From the north"/>
+<Viewpoint DEF="vp_added_1" position="11.2 1.8 5.601" orientation="-0.09852 -0.9823 -0.1594 2.05" fieldOfView="0.98" description="Santa asleep on the saloon porch"/>
+    <DirectionalLight color="0.5 0.62 0.9" intensity="0.55" ambientIntensity="0.2" direction="-0.45 -1 -0.35" global="true"/>
+    <DirectionalLight color="0.38 0.4 0.55" intensity="0.3" ambientIntensity="0.1" direction="0.4 -1 0.6" global="true"/>
+    <SpotLight color="1 0.85 0.6" intensity="0.9" beamWidth="0.5" cutOffAngle="0.95" attenuation="1 0.01 0" radius="60" location="9 11 9" direction="-0.5 -0.62 -0.5" global="true"/>
+    <Shape>
+      <Appearance><Material diffuseColor="0.84 0.88 0.96"/></Appearance>
+      <Transform translation="0 -0.25 0"><Box size="260 0.5 260"/></Transform>
+    </Shape>
+    <Shape>
+      <Appearance><Material diffuseColor="0.5 0.5 0.56"/></Appearance>
+      <Transform translation="0 0.012 0"><Box size="52 0.025 3.4"/></Transform>
+      <Transform translation="0 0.013 0" rotation="0 1 0 1.5708"><Box size="52 0.025 3.4"/></Transform>
+      <Transform translation="0 0.02 0"><Cylinder radius="9.5" height="0.04"/></Transform>
+    </Shape>
+    <Shape>
+      <Appearance><Material diffuseColor="0.88 0.91 0.98"/></Appearance>
+      <Transform translation="-14 0 20" scale="3.2 0.55 2"><Sphere radius="1"/></Transform>
+    </Shape>
+    <Shape>
+      <Appearance><Material diffuseColor="0.88 0.91 0.98"/></Appearance>
+      <Transform translation="21 0 -14" scale="2.6 0.55 1.8"><Sphere radius="1"/></Transform>
+    </Shape>
+    <Shape>
+      <Appearance><Material diffuseColor="0.88 0.91 0.98"/></Appearance>
+      <Transform translation="16 0 21" scale="3.8 0.55 2.4"><Sphere radius="1"/></Transform>
+    </Shape>
+    <Shape>
+      <Appearance><Material diffuseColor="0.88 0.91 0.98"/></Appearance>
+      <Transform translation="-22 0 -8" scale="2.8 0.55 2.2"><Sphere radius="1"/></Transform>
+    </Shape>
+    <Shape>
+      <Appearance><Material diffuseColor="0.88 0.91 0.98"/></Appearance>
+      <Transform translation="7 0 -21" scale="3.4 0.55 2"><Sphere radius="1"/></Transform>
+    </Shape>
+    <Shape>
+      <Appearance><Material diffuseColor="0.88 0.91 0.98"/></Appearance>
+      <Transform translation="-19 0 12" scale="2.4 0.55 1.6"><Sphere radius="1"/></Transform>
+    </Shape>
+    <Group DEF="House_79">
+      <Transform><Inline url='"./assets/house.glb"'/></Transform>
+    </Group>
+    <Transform translation="-24 0 -16" rotation="0 1 0 0.9828"><Group USE="House_79"/></Transform>
+    <Transform translation="-16 0 -24" rotation="0 1 0 0.588"><Group USE="House_79"/></Transform>
+    <Transform translation="2 0 -27" rotation="0 1 0 -0.07394"><Group USE="House_79"/></Transform>
+    <Transform translation="20 0 -19" rotation="0 1 0 -0.811"><Group USE="House_79"/></Transform>
+    <Transform translation="26 0 2" rotation="0 1 0 -1.648"><Group USE="House_79"/></Transform>
+    <Transform translation="22 0 18" rotation="0 1 0 -2.257"><Group USE="House_79"/></Transform>
+    <Transform translation="-4 0 27" rotation="0 1 0 2.995"><Group USE="House_79"/></Transform>
+    <Transform translation="-22 0 14" rotation="0 1 0 2.138"><Group USE="House_79"/></Transform>
+    <Transform translation="-17.5 0 -13" rotation="0 1 0 0.9319"><Inline url='"./assets/clock_tower.glb"'/></Transform>
+    <Transform translation="12.5 0 -9.5" rotation="0 1 0 -0.9209"><Inline url='"./assets/market_stall.glb"'/></Transform>
+    <Transform translation="-11 0 8" rotation="0 1 0 2.2">
+      <Inline url='"./assets/chestnut_stand.glb"'/>
+      <Transform translation="-0.45 1.85 0">
+        <Shape><Appearance><Material diffuseColor="0.4 0.12 0.02" emissiveColor="1 0.42 0.08"/></Appearance><Cone radius="0.17" height="0.55"/></Shape>
+        <Shape><Appearance><Material diffuseColor="0.45 0.16 0.02" emissiveColor="1 0.6 0.15"/></Appearance><Transform translation="0.35 0.08 0.1"><Cone radius="0.12" height="0.4"/></Transform></Shape>
+      </Transform>
+    </Transform>
+    <Transform translation="18 0 9" rotation="0 1 0 -2.034">
+      <Inline url='"./assets/saloon.glb"'/>
+      <Transform translation="0 0.28 4.9"><Inline url='"./assets/santa.glb"'/></Transform>
+    </Transform>
+    <Transform translation="-8 0 13" rotation="0 1 0 0.7"><Inline url='"./assets/sleigh.glb"'/></Transform>
+    <Transform translation="11.5 0 0">
+      <Shape>
+        <Appearance><Material diffuseColor="0.16 0.16 0.18"/></Appearance>
+        <Transform translation="0 1.8 0"><Cylinder radius="0.07" height="3.6"/></Transform>
+      </Shape>
+      <Shape>
+        <Appearance><Material diffuseColor="0.2 0.18 0.16" emissiveColor="1 0.72 0.35"/></Appearance>
+        <Transform translation="0 3.78 0"><Box size="0.36 0.46 0.36"/></Transform>
+      </Shape>
+      <Shape>
+        <Appearance><Material diffuseColor="0.14 0.14 0.16"/></Appearance>
+        <Transform translation="0 4.18 0"><Cone radius="0.36" height="0.34"/></Transform>
+      </Shape>
+      <PointLight color="1 0.72 0.38" intensity="1.15" attenuation="1 0.07 0.008" radius="34" location="0 3.78 0"/>
+    </Transform>
+    <Transform translation="5.75 0 9.959">
+      <Shape>
+        <Appearance><Material diffuseColor="0.16 0.16 0.18"/></Appearance>
+        <Transform translation="0 1.8 0"><Cylinder radius="0.07" height="3.6"/></Transform>
+      </Shape>
+      <Shape>
+        <Appearance><Material diffuseColor="0.2 0.18 0.16" emissiveColor="1 0.72 0.35"/></Appearance>
+        <Transform translation="0 3.78 0"><Box size="0.36 0.46 0.36"/></Transform>
+      </Shape>
+      <Shape>
+        <Appearance><Material diffuseColor="0.14 0.14 0.16"/></Appearance>
+        <Transform translation="0 4.18 0"><Cone radius="0.36" height="0.34"/></Transform>
+      </Shape>
+      <PointLight color="1 0.72 0.38" intensity="1.15" attenuation="1 0.07 0.008" radius="34" location="0 3.78 0"/>
+    </Transform>
+    <Transform translation="-5.75 0 9.959">
+      <Shape>
+        <Appearance><Material diffuseColor="0.16 0.16 0.18"/></Appearance>
+        <Transform translation="0 1.8 0"><Cylinder radius="0.07" height="3.6"/></Transform>
+      </Shape>
+      <Shape>
+        <Appearance><Material diffuseColor="0.2 0.18 0.16" emissiveColor="1 0.72 0.35"/></Appearance>
+        <Transform translation="0 3.78 0"><Box size="0.36 0.46 0.36"/></Transform>
+      </Shape>
+      <Shape>
+        <Appearance><Material diffuseColor="0.14 0.14 0.16"/></Appearance>
+        <Transform translation="0 4.18 0"><Cone radius="0.36" height="0.34"/></Transform>
+      </Shape>
+      <PointLight color="1 0.72 0.38" intensity="1.15" attenuation="1 0.07 0.008" radius="34" location="0 3.78 0"/>
+    </Transform>
+    <Transform translation="-11.5 0 1.408e-15">
+      <Shape>
+        <Appearance><Material diffuseColor="0.16 0.16 0.18"/></Appearance>
+        <Transform translation="0 1.8 0"><Cylinder radius="0.07" height="3.6"/></Transform>
+      </Shape>
+      <Shape>
+        <Appearance><Material diffuseColor="0.2 0.18 0.16" emissiveColor="1 0.72 0.35"/></Appearance>
+        <Transform translation="0 3.78 0"><Box size="0.36 0.46 0.36"/></Transform>
+      </Shape>
+      <Shape>
+        <Appearance><Material diffuseColor="0.14 0.14 0.16"/></Appearance>
+        <Transform translation="0 4.18 0"><Cone radius="0.36" height="0.34"/></Transform>
+      </Shape>
+      <PointLight color="1 0.72 0.38" intensity="1.15" attenuation="1 0.07 0.008" radius="34" location="0 3.78 0"/>
+    </Transform>
+    <Transform translation="-5.75 0 -9.959">
+      <Shape>
+        <Appearance><Material diffuseColor="0.16 0.16 0.18"/></Appearance>
+        <Transform translation="0 1.8 0"><Cylinder radius="0.07" height="3.6"/></Transform>
+      </Shape>
+      <Shape>
+        <Appearance><Material diffuseColor="0.2 0.18 0.16" emissiveColor="1 0.72 0.35"/></Appearance>
+        <Transform translation="0 3.78 0"><Box size="0.36 0.46 0.36"/></Transform>
+      </Shape>
+      <Shape>
+        <Appearance><Material diffuseColor="0.14 0.14 0.16"/></Appearance>
+        <Transform translation="0 4.18 0"><Cone radius="0.36" height="0.34"/></Transform>
+      </Shape>
+      <PointLight color="1 0.72 0.38" intensity="1.15" attenuation="1 0.07 0.008" radius="34" location="0 3.78 0"/>
+    </Transform>
+    <Transform translation="5.75 0 -9.959">
+      <Shape>
+        <Appearance><Material diffuseColor="0.16 0.16 0.18"/></Appearance>
+        <Transform translation="0 1.8 0"><Cylinder radius="0.07" height="3.6"/></Transform>
+      </Shape>
+      <Shape>
+        <Appearance><Material diffuseColor="0.2 0.18 0.16" emissiveColor="1 0.72 0.35"/></Appearance>
+        <Transform translation="0 3.78 0"><Box size="0.36 0.46 0.36"/></Transform>
+      </Shape>
+      <Shape>
+        <Appearance><Material diffuseColor="0.14 0.14 0.16"/></Appearance>
+        <Transform translation="0 4.18 0"><Cone radius="0.36" height="0.34"/></Transform>
+      </Shape>
+      <PointLight color="1 0.72 0.38" intensity="1.15" attenuation="1 0.07 0.008" radius="34" location="0 3.78 0"/>
+    </Transform>
+    <Group DEF="OrnamentUnit">
+      <Transform><Inline url='"./assets/ornament.glb"'/></Transform>
+    </Group>
+    <Transform><Inline url='"./assets/christmas_tree.glb"'/></Transform>
+    <Transform translation="0 5.4 0"><Inline url='"./assets/garland.glb"'/></Transform>
+    <Transform translation="0 2.1 2.5"><Inline url='"./assets/wreath.glb"'/></Transform>
+    <Transform translation="2.063 1.3 1.412"><Group USE="OrnamentUnit"/></Transform>
+    <Transform translation="-0.4013 1.791 2.315"><Group USE="OrnamentUnit"/></Transform>
+    <Transform translation="-2.128 2.282 0.5588"><Group USE="OrnamentUnit"/></Transform>
+    <Transform translation="-1.297 2.773 -1.587"><Group USE="OrnamentUnit"/></Transform>
+    <Transform translation="0.8387 3.264 -1.705"><Group USE="OrnamentUnit"/></Transform>
+    <Transform translation="1.749 3.755 0.0504"><Group USE="OrnamentUnit"/></Transform>
+    <Transform translation="0.6225 4.245 1.474"><Group USE="OrnamentUnit"/></Transform>
+    <Transform translation="-0.9807 4.736 1.068"><Group USE="OrnamentUnit"/></Transform>
+    <Transform translation="-1.236 5.227 -0.402"><Group USE="OrnamentUnit"/></Transform>
+    <Transform translation="-0.1308 5.718 -1.143"><Group USE="OrnamentUnit"/></Transform>
+    <Transform translation="0.8565 6.209 -0.5162"><Group USE="OrnamentUnit"/></Transform>
+    <Transform translation="0.7015 6.7 0.4799"><Group USE="OrnamentUnit"/></Transform>
+    <Transform translation="1.662 1.55 1.662"><Inline url='"./assets/lantern.glb"'/></Transform>
+    <Transform translation="-1.662 1.55 1.662"><Inline url='"./assets/lantern.glb"'/></Transform>
+    <Transform translation="-1.662 1.55 -1.662"><Inline url='"./assets/lantern.glb"'/></Transform>
+    <Transform translation="1.662 1.55 -1.662"><Inline url='"./assets/lantern.glb"'/></Transform>
+    <Shape>
+      <Appearance><Material diffuseColor="0.6 0.45 0.1" emissiveColor="1 0.8 0.3"/></Appearance>
+      <Transform translation="0 8.62 0"><Sphere radius="0.3"/></Transform>
+    </Shape>
+    <PointLight color="1 0.8 0.45" intensity="0.9" attenuation="1 0.05 0" radius="22" location="0 8.4 0"/>
+    <Switch DEF="FallingSnow" whichChoice="0">
+      <Group>
+        <ParticleSystem DEF="SnowFlakes_1" maxParticles="2600" particleLifetime="46" particleSize="0.07 0.07" geometryType="QUAD">
+          <VolumeEmitter speed="0.12" variation="0.05" direction="0 -1 0" coordIndex="0 1 2 3 -1 7 6 5 4 -1 0 4 5 1 -1 1 5 6 2 -1 2 6 7 3 -1 3 7 4 0 -1">
+            <Coordinate point="-45 1 -45, 45 1 -45, 45 30 -45, -45 30 -45, -45 1 45, 45 1 45, 45 30 45, -45 30 45"/>
+          </VolumeEmitter>
+          <ForcePhysicsModel force="0 -0.45 0"/>
+          <WindPhysicsModel direction="1 0 0.25" speed="0.65"/>
+          <Appearance><Material diffuseColor="0.95 0.96 1" emissiveColor="0.5 0.53 0.6" transparency="0.12"/></Appearance>
+        </ParticleSystem>
+        <ParticleSystem DEF="SnowFlakes_2" maxParticles="1800" particleLifetime="38" particleSize="0.11 0.11" geometryType="QUAD">
+          <VolumeEmitter speed="0.12" variation="0.05" direction="0 -1 0" coordIndex="0 1 2 3 -1 7 6 5 4 -1 0 4 5 1 -1 1 5 6 2 -1 2 6 7 3 -1 3 7 4 0 -1">
+            <Coordinate point="-45 1 -45, 45 1 -45, 45 26 -45, -45 26 -45, -45 1 45, 45 1 45, 45 26 45, -45 26 45"/>
+          </VolumeEmitter>
+          <ForcePhysicsModel force="0 -0.45 0"/>
+          <WindPhysicsModel direction="1 0 0.25" speed="0.65"/>
+          <Appearance><Material diffuseColor="0.95 0.96 1" emissiveColor="0.5 0.53 0.6" transparency="0.12"/></Appearance>
+        </ParticleSystem>
+        <ParticleSystem DEF="SnowFlakes_3" maxParticles="1200" particleLifetime="30" particleSize="0.16 0.16" geometryType="QUAD">
+          <VolumeEmitter speed="0.12" variation="0.05" direction="0 -1 0" coordIndex="0 1 2 3 -1 7 6 5 4 -1 0 4 5 1 -1 1 5 6 2 -1 2 6 7 3 -1 3 7 4 0 -1">
+            <Coordinate point="-45 1 -45, 45 1 -45, 45 22 -45, -45 22 -45, -45 1 45, 45 1 45, 45 22 45, -45 22 45"/>
+          </VolumeEmitter>
+          <ForcePhysicsModel force="0 -0.45 0"/>
+          <WindPhysicsModel direction="1 0 0.25" speed="0.65"/>
+          <Appearance><Material diffuseColor="0.95 0.96 1" emissiveColor="0.5 0.53 0.6" transparency="0.12"/></Appearance>
+        </ParticleSystem>
+      </Group>
+      <Group>
+        <Transform translation="0 18 0"><Inline url='"./assets/falling_snow_1.glb"'/></Transform>
+        <Transform translation="0 12 0"><Inline url='"./assets/falling_snow_2.glb"'/></Transform>
+        <Transform translation="0 6 0"><Inline url='"./assets/falling_snow_3.glb"'/></Transform>
+        <Inline url='"./assets/snow_on_the_ground.glb"'/>
+      </Group>
+    </Switch>
+    <!-- fox: walks the square (path + heading + stride routed from one clock pair) -->
+    <Transform DEF="obj_0_fox">
+      <Transform DEF="obj_0_stride">
+        <Inline url='"./assets/fox.glb"'/>
+      </Transform>
+    </Transform>
+    <TimeSensor DEF="obj_0_walkClock" cycleInterval="46" loop="true"/>
+    <PositionInterpolator DEF="obj_0_path" key="0 0.0625 0.125 0.1875 0.25 0.3125 0.375 0.4375 0.5 0.5625 0.625 0.6875 0.75 0.8125 0.875 0.9375 1" keyValue="0 0 7, 2.679 0 6.467, 4.95 0 4.95, 6.467 0 2.679, 7 0 4.286e-16, 6.467 0 -2.679, 4.95 0 -4.95, 2.679 0 -6.467, 8.573e-16 0 -7, -2.679 0 -6.467, -4.95 0 -4.95, -6.467 0 -2.679, -7 0 -1.286e-15, -6.467 0 2.679, -4.95 0 4.95, -2.679 0 6.467, -1.715e-15 0 7"/>
+    <OrientationInterpolator DEF="obj_0_heading" key="0 0.0625 0.125 0.1875 0.25 0.3125 0.375 0.4375 0.5 0.5625 0.625 0.6875 0.75 0.8125 0.875 0.9375 1" keyValue="0 1 0 1.571, 0 1 0 1.963, 0 1 0 2.356, 0 1 0 2.749, 0 1 0 3.142, 0 1 0 3.534, 0 1 0 3.927, 0 1 0 4.32, 0 1 0 4.712, 0 1 0 5.105, 0 1 0 5.498, 0 1 0 5.89, 0 1 0 6.283, 0 1 0 6.676, 0 1 0 7.069, 0 1 0 7.461, 0 1 0 7.854"/>
+    <ROUTE fromNode="obj_0_walkClock" fromField="fraction_changed" toNode="obj_0_path" toField="set_fraction"/>
+    <ROUTE fromNode="obj_0_walkClock" fromField="fraction_changed" toNode="obj_0_heading" toField="set_fraction"/>
+    <ROUTE fromNode="obj_0_path" fromField="value_changed" toNode="obj_0_fox" toField="translation"/>
+    <ROUTE fromNode="obj_0_heading" fromField="value_changed" toNode="obj_0_fox" toField="rotation"/>
+    <TimeSensor DEF="obj_0_strideClock" cycleInterval="0.52" loop="true"/>
+    <PositionInterpolator DEF="obj_0_strideAnim" key="0 0.25 0.5 0.75 1" keyValue="0 0 0, 0 0.055 0, 0 0 0, 0 0.055 0, 0 0 0"/>
+    <ROUTE fromNode="obj_0_strideClock" fromField="fraction_changed" toNode="obj_0_strideAnim" toField="set_fraction"/>
+    <ROUTE fromNode="obj_0_strideAnim" fromField="value_changed" toNode="obj_0_stride" toField="translation"/>
+    <!-- wolf: walks the square (path + heading + stride routed from one clock pair) -->
+    <Transform DEF="obj_1_wolf">
+      <Transform DEF="obj_1_stride">
+        <Inline url='"./assets/wolf.glb"'/>
+      </Transform>
+    </Transform>
+    <TimeSensor DEF="obj_1_walkClock" cycleInterval="58" loop="true"/>
+    <PositionInterpolator DEF="obj_1_path" key="0 0.0625 0.125 0.1875 0.25 0.3125 0.375 0.4375 0.5 0.5625 0.625 0.6875 0.75 0.8125 0.875 0.9375 1" keyValue="8.632 0 -5.048, 9.907 0 -1.361, 9.674 0 2.534, 7.968 0 6.043, 5.048 0 8.632, 1.361 0 9.907, -2.534 0 9.674, -6.043 0 7.968, -8.632 0 5.048, -9.907 0 1.361, -9.674 0 -2.534, -7.968 0 -6.043, -5.048 0 -8.632, -1.361 0 -9.907, 2.534 0 -9.674, 6.043 0 -7.968, 8.632 0 -5.048"/>
+    <OrientationInterpolator DEF="obj_1_heading" key="0 0.0625 0.125 0.1875 0.25 0.3125 0.375 0.4375 0.5 0.5625 0.625 0.6875 0.75 0.8125 0.875 0.9375 1" keyValue="0 1 0 0.5292, 0 1 0 0.1365, 0 1 0 -0.2562, 0 1 0 -0.6489, 0 1 0 -1.042, 0 1 0 -1.434, 0 1 0 -1.827, 0 1 0 -2.22, 0 1 0 -2.612, 0 1 0 -3.005, 0 1 0 -3.398, 0 1 0 -3.79, 0 1 0 -4.183, 0 1 0 -4.576, 0 1 0 -4.969, 0 1 0 -5.361, 0 1 0 -5.754"/>
+    <ROUTE fromNode="obj_1_walkClock" fromField="fraction_changed" toNode="obj_1_path" toField="set_fraction"/>
+    <ROUTE fromNode="obj_1_walkClock" fromField="fraction_changed" toNode="obj_1_heading" toField="set_fraction"/>
+    <ROUTE fromNode="obj_1_path" fromField="value_changed" toNode="obj_1_wolf" toField="translation"/>
+    <ROUTE fromNode="obj_1_heading" fromField="value_changed" toNode="obj_1_wolf" toField="rotation"/>
+    <TimeSensor DEF="obj_1_strideClock" cycleInterval="0.62" loop="true"/>
+    <PositionInterpolator DEF="obj_1_strideAnim" key="0 0.25 0.5 0.75 1" keyValue="0 0 0, 0 0.05 0, 0 0 0, 0 0.05 0, 0 0 0"/>
+    <ROUTE fromNode="obj_1_strideClock" fromField="fraction_changed" toNode="obj_1_strideAnim" toField="set_fraction"/>
+    <ROUTE fromNode="obj_1_strideAnim" fromField="value_changed" toNode="obj_1_stride" toField="translation"/>
+    <!-- deer: walks the square (path + heading + stride routed from one clock pair) -->
+    <Transform DEF="obj_2_deer">
+      <Transform DEF="obj_2_stride">
+        <Inline url='"./assets/deer.glb"'/>
+      </Transform>
+    </Transform>
+    <TimeSensor DEF="obj_2_walkClock" cycleInterval="66" loop="true"/>
+    <PositionInterpolator DEF="obj_2_path" key="0 0.0625 0.125 0.1875 0.25 0.3125 0.375 0.4375 0.5 0.5625 0.625 0.6875 0.75 0.8125 0.875 0.9375 1" keyValue="-9.838 0 -8.497, -12.34 0 -4.086, -12.97 0 0.9483, -11.62 0 5.838, -8.497 0 9.838, -4.086 0 12.34, 0.9483 0 12.97, 5.838 0 11.62, 9.838 0 8.497, 12.34 0 4.086, 12.97 0 -0.9483, 11.62 0 -5.838, 8.497 0 -9.838, 4.086 0 -12.34, -0.9483 0 -12.97, -5.838 0 -11.62, -9.838 0 -8.497"/>
+    <OrientationInterpolator DEF="obj_2_heading" key="0 0.0625 0.125 0.1875 0.25 0.3125 0.375 0.4375 0.5 0.5625 0.625 0.6875 0.75 0.8125 0.875 0.9375 1" keyValue="0 1 0 -0.7124, 0 1 0 -0.3197, 0 1 0 0.07301, 0 1 0 0.4657, 0 1 0 0.8584, 0 1 0 1.251, 0 1 0 1.644, 0 1 0 2.037, 0 1 0 2.429, 0 1 0 2.822, 0 1 0 3.215, 0 1 0 3.607, 0 1 0 4, 0 1 0 4.393, 0 1 0 4.785, 0 1 0 5.178, 0 1 0 5.571"/>
+    <ROUTE fromNode="obj_2_walkClock" fromField="fraction_changed" toNode="obj_2_path" toField="set_fraction"/>
+    <ROUTE fromNode="obj_2_walkClock" fromField="fraction_changed" toNode="obj_2_heading" toField="set_fraction"/>
+    <ROUTE fromNode="obj_2_path" fromField="value_changed" toNode="obj_2_deer" toField="translation"/>
+    <ROUTE fromNode="obj_2_heading" fromField="value_changed" toNode="obj_2_deer" toField="rotation"/>
+    <TimeSensor DEF="obj_2_strideClock" cycleInterval="0.56" loop="true"/>
+    <PositionInterpolator DEF="obj_2_strideAnim" key="0 0.25 0.5 0.75 1" keyValue="0 0 0, 0 0.05 0, 0 0 0, 0 0.05 0, 0 0 0"/>
+    <ROUTE fromNode="obj_2_strideClock" fromField="fraction_changed" toNode="obj_2_strideAnim" toField="set_fraction"/>
+    <ROUTE fromNode="obj_2_strideAnim" fromField="value_changed" toNode="obj_2_stride" toField="translation"/>
+    <!-- rabbit: walks the square (path + heading + stride routed from one clock pair) -->
+    <Transform DEF="obj_3_rabbit">
+      <Transform DEF="obj_3_stride">
+        <Inline url='"./assets/rabbit.glb"'/>
+      </Transform>
+    </Transform>
+    <TimeSensor DEF="obj_3_walkClock" cycleInterval="34" loop="true"/>
+    <PositionInterpolator DEF="obj_3_path" key="0 0.0625 0.125 0.1875 0.25 0.3125 0.375 0.4375 0.5 0.5625 0.625 0.6875 0.75 0.8125 0.875 0.9375 1" keyValue="5.126 0 1.993, 5.499 0 -0.1205, 5.034 0 -2.216, 3.803 0 -3.973, 1.993 0 -5.126, -0.1205 0 -5.499, -2.216 0 -5.034, -3.973 0 -3.803, -5.126 0 -1.993, -5.499 0 0.1205, -5.034 0 2.216, -3.803 0 3.973, -1.993 0 5.126, 0.1205 0 5.499, 2.216 0 5.034, 3.973 0 3.803, 5.126 0 1.993"/>
+    <OrientationInterpolator DEF="obj_3_heading" key="0 0.0625 0.125 0.1875 0.25 0.3125 0.375 0.4375 0.5 0.5625 0.625 0.6875 0.75 0.8125 0.875 0.9375 1" keyValue="0 1 0 2.771, 0 1 0 3.163, 0 1 0 3.556, 0 1 0 3.949, 0 1 0 4.342, 0 1 0 4.734, 0 1 0 5.127, 0 1 0 5.52, 0 1 0 5.912, 0 1 0 6.305, 0 1 0 6.698, 0 1 0 7.09, 0 1 0 7.483, 0 1 0 7.876, 0 1 0 8.269, 0 1 0 8.661, 0 1 0 9.054"/>
+    <ROUTE fromNode="obj_3_walkClock" fromField="fraction_changed" toNode="obj_3_path" toField="set_fraction"/>
+    <ROUTE fromNode="obj_3_walkClock" fromField="fraction_changed" toNode="obj_3_heading" toField="set_fraction"/>
+    <ROUTE fromNode="obj_3_path" fromField="value_changed" toNode="obj_3_rabbit" toField="translation"/>
+    <ROUTE fromNode="obj_3_heading" fromField="value_changed" toNode="obj_3_rabbit" toField="rotation"/>
+    <TimeSensor DEF="obj_3_strideClock" cycleInterval="0.38" loop="true"/>
+    <PositionInterpolator DEF="obj_3_strideAnim" key="0 0.25 0.5 0.75 1" keyValue="0 0 0, 0 0.1 0, 0 0 0, 0 0.1 0, 0 0 0"/>
+    <ROUTE fromNode="obj_3_strideClock" fromField="fraction_changed" toNode="obj_3_strideAnim" toField="set_fraction"/>
+    <ROUTE fromNode="obj_3_strideAnim" fromField="value_changed" toNode="obj_3_stride" toField="translation"/>
+    <!-- bear: walks the square (path + heading + stride routed from one clock pair) -->
+    <Transform DEF="obj_4_bear">
+      <Transform DEF="obj_4_stride">
+        <Inline url='"./assets/bear.glb"'/>
+      </Transform>
+    </Transform>
+    <TimeSensor DEF="obj_4_walkClock" cycleInterval="84" loop="true"/>
+    <PositionInterpolator DEF="obj_4_path" key="0 0.0625 0.125 0.1875 0.25 0.3125 0.375 0.4375 0.5 0.5625 0.625 0.6875 0.75 0.8125 0.875 0.9375 1" keyValue="-12.9 0 8.593, -15.21 0 3.002, -15.2 0 -3.046, -12.88 0 -8.63, -8.593 0 -12.9, -3.002 0 -15.21, 3.046 0 -15.2, 8.63 0 -12.88, 12.9 0 -8.593, 15.21 0 -3.002, 15.2 0 3.046, 12.88 0 8.63, 8.593 0 12.9, 3.002 0 15.21, -3.046 0 15.2, -8.63 0 12.88, -12.9 0 8.593"/>
+    <OrientationInterpolator DEF="obj_4_heading" key="0 0.0625 0.125 0.1875 0.25 0.3125 0.375 0.4375 0.5 0.5625 0.625 0.6875 0.75 0.8125 0.875 0.9375 1" keyValue="0 1 0 -2.554, 0 1 0 -2.947, 0 1 0 -3.339, 0 1 0 -3.732, 0 1 0 -4.125, 0 1 0 -4.517, 0 1 0 -4.91, 0 1 0 -5.303, 0 1 0 -5.696, 0 1 0 -6.088, 0 1 0 -6.481, 0 1 0 -6.874, 0 1 0 -7.266, 0 1 0 -7.659, 0 1 0 -8.052, 0 1 0 -8.444, 0 1 0 -8.837"/>
+    <ROUTE fromNode="obj_4_walkClock" fromField="fraction_changed" toNode="obj_4_path" toField="set_fraction"/>
+    <ROUTE fromNode="obj_4_walkClock" fromField="fraction_changed" toNode="obj_4_heading" toField="set_fraction"/>
+    <ROUTE fromNode="obj_4_path" fromField="value_changed" toNode="obj_4_bear" toField="translation"/>
+    <ROUTE fromNode="obj_4_heading" fromField="value_changed" toNode="obj_4_bear" toField="rotation"/>
+    <TimeSensor DEF="obj_4_strideClock" cycleInterval="0.72" loop="true"/>
+    <PositionInterpolator DEF="obj_4_strideAnim" key="0 0.25 0.5 0.75 1" keyValue="0 0 0, 0 0.045 0, 0 0 0, 0 0.045 0, 0 0 0"/>
+    <ROUTE fromNode="obj_4_strideClock" fromField="fraction_changed" toNode="obj_4_strideAnim" toField="set_fraction"/>
+    <ROUTE fromNode="obj_4_strideAnim" fromField="value_changed" toNode="obj_4_stride" toField="translation"/>
+    <!-- cat: walks the square (path + heading + stride routed from one clock pair) -->
+    <Transform DEF="obj_5_cat">
+      <Transform DEF="obj_5_stride">
+        <Inline url='"./assets/cat.glb"'/>
+      </Transform>
+    </Transform>
+    <TimeSensor DEF="obj_5_walkClock" cycleInterval="52" loop="true"/>
+    <PositionInterpolator DEF="obj_5_path" key="0 0.0625 0.125 0.1875 0.25 0.3125 0.375 0.4375 0.5 0.5625 0.625 0.6875 0.75 0.8125 0.875 0.9375 1" keyValue="-1.341 0 -8.394, -4.451 0 -7.242, -6.883 0 -4.987, -8.268 0 -1.973, -8.394 0 1.341, -7.242 0 4.451, -4.987 0 6.883, -1.973 0 8.268, 1.341 0 8.394, 4.451 0 7.242, 6.883 0 4.987, 8.268 0 1.973, 8.394 0 -1.341, 7.242 0 -4.451, 4.987 0 -6.883, 1.973 0 -8.268, -1.341 0 -8.394"/>
+    <OrientationInterpolator DEF="obj_5_heading" key="0 0.0625 0.125 0.1875 0.25 0.3125 0.375 0.4375 0.5 0.5625 0.625 0.6875 0.75 0.8125 0.875 0.9375 1" keyValue="0 1 0 -1.412, 0 1 0 -1.02, 0 1 0 -0.627, 0 1 0 -0.2343, 0 1 0 0.1584, 0 1 0 0.5511, 0 1 0 0.9438, 0 1 0 1.337, 0 1 0 1.729, 0 1 0 2.122, 0 1 0 2.515, 0 1 0 2.907, 0 1 0 3.3, 0 1 0 3.693, 0 1 0 4.085, 0 1 0 4.478, 0 1 0 4.871"/>
+    <ROUTE fromNode="obj_5_walkClock" fromField="fraction_changed" toNode="obj_5_path" toField="set_fraction"/>
+    <ROUTE fromNode="obj_5_walkClock" fromField="fraction_changed" toNode="obj_5_heading" toField="set_fraction"/>
+    <ROUTE fromNode="obj_5_path" fromField="value_changed" toNode="obj_5_cat" toField="translation"/>
+    <ROUTE fromNode="obj_5_heading" fromField="value_changed" toNode="obj_5_cat" toField="rotation"/>
+    <TimeSensor DEF="obj_5_strideClock" cycleInterval="0.48" loop="true"/>
+    <PositionInterpolator DEF="obj_5_strideAnim" key="0 0.25 0.5 0.75 1" keyValue="0 0 0, 0 0.045 0, 0 0 0, 0 0.045 0, 0 0 0"/>
+    <ROUTE fromNode="obj_5_strideClock" fromField="fraction_changed" toNode="obj_5_strideAnim" toField="set_fraction"/>
+    <ROUTE fromNode="obj_5_strideAnim" fromField="value_changed" toNode="obj_5_stride" toField="translation"/>
+    <!-- dog: walks the square (path + heading + stride routed from one clock pair) -->
+    <Transform DEF="obj_6_dog">
+      <Transform DEF="obj_6_stride">
+        <Inline url='"./assets/dog.glb"'/>
+      </Transform>
+    </Transform>
+    <TimeSensor DEF="obj_6_walkClock" cycleInterval="60" loop="true"/>
+    <PositionInterpolator DEF="obj_6_path" key="0 0.0625 0.125 0.1875 0.25 0.3125 0.375 0.4375 0.5 0.5625 0.625 0.6875 0.75 0.8125 0.875 0.9375 1" keyValue="7.602 0 9.025, 3.569 0 11.25, -1.006 0 11.76, -5.429 0 10.48, -9.025 0 7.602, -11.25 0 3.569, -11.76 0 -1.006, -10.48 0 -5.429, -7.602 0 -9.025, -3.569 0 -11.25, 1.006 0 -11.76, 5.429 0 -10.48, 9.025 0 -7.602, 11.25 0 -3.569, 11.76 0 1.006, 10.48 0 5.429, 7.602 0 9.025"/>
+    <OrientationInterpolator DEF="obj_6_heading" key="0 0.0625 0.125 0.1875 0.25 0.3125 0.375 0.4375 0.5 0.5625 0.625 0.6875 0.75 0.8125 0.875 0.9375 1" keyValue="0 1 0 -0.8708, 0 1 0 -1.263, 0 1 0 -1.656, 0 1 0 -2.049, 0 1 0 -2.442, 0 1 0 -2.834, 0 1 0 -3.227, 0 1 0 -3.62, 0 1 0 -4.012, 0 1 0 -4.405, 0 1 0 -4.798, 0 1 0 -5.19, 0 1 0 -5.583, 0 1 0 -5.976, 0 1 0 -6.369, 0 1 0 -6.761, 0 1 0 -7.154"/>
+    <ROUTE fromNode="obj_6_walkClock" fromField="fraction_changed" toNode="obj_6_path" toField="set_fraction"/>
+    <ROUTE fromNode="obj_6_walkClock" fromField="fraction_changed" toNode="obj_6_heading" toField="set_fraction"/>
+    <ROUTE fromNode="obj_6_path" fromField="value_changed" toNode="obj_6_dog" toField="translation"/>
+    <ROUTE fromNode="obj_6_heading" fromField="value_changed" toNode="obj_6_dog" toField="rotation"/>
+    <TimeSensor DEF="obj_6_strideClock" cycleInterval="0.54" loop="true"/>
+    <PositionInterpolator DEF="obj_6_strideAnim" key="0 0.25 0.5 0.75 1" keyValue="0 0 0, 0 0.05 0, 0 0 0, 0 0.05 0, 0 0 0"/>
+    <ROUTE fromNode="obj_6_strideClock" fromField="fraction_changed" toNode="obj_6_strideAnim" toField="set_fraction"/>
+    <ROUTE fromNode="obj_6_strideAnim" fromField="value_changed" toNode="obj_6_stride" toField="translation"/>
+    <!-- goat: walks the square (path + heading + stride routed from one clock pair) -->
+    <Transform DEF="obj_7_goat">
+      <Transform DEF="obj_7_stride">
+        <Inline url='"./assets/goat.glb"'/>
+      </Transform>
+    </Transform>
+    <TimeSensor DEF="obj_7_walkClock" cycleInterval="56" loop="true"/>
+    <PositionInterpolator DEF="obj_7_path" key="0 0.0625 0.125 0.1875 0.25 0.3125 0.375 0.4375 0.5 0.5625 0.625 0.6875 0.75 0.8125 0.875 0.9375 1" keyValue="-3.44 0 8.533, 0.08753 0 9.2, 3.601 0 8.466, 6.567 0 6.443, 8.533 0 3.44, 9.2 0 -0.08753, 8.466 0 -3.601, 6.443 0 -6.567, 3.44 0 -8.533, -0.08753 0 -9.2, -3.601 0 -8.466, -6.567 0 -6.443, -8.533 0 -3.44, -9.2 0 0.08753, -8.466 0 3.601, -6.443 0 6.567, -3.44 0 8.533"/>
+    <OrientationInterpolator DEF="obj_7_heading" key="0 0.0625 0.125 0.1875 0.25 0.3125 0.375 0.4375 0.5 0.5625 0.625 0.6875 0.75 0.8125 0.875 0.9375 1" keyValue="0 1 0 1.188, 0 1 0 1.58, 0 1 0 1.973, 0 1 0 2.366, 0 1 0 2.758, 0 1 0 3.151, 0 1 0 3.544, 0 1 0 3.937, 0 1 0 4.329, 0 1 0 4.722, 0 1 0 5.115, 0 1 0 5.507, 0 1 0 5.9, 0 1 0 6.293, 0 1 0 6.685, 0 1 0 7.078, 0 1 0 7.471"/>
+    <ROUTE fromNode="obj_7_walkClock" fromField="fraction_changed" toNode="obj_7_path" toField="set_fraction"/>
+    <ROUTE fromNode="obj_7_walkClock" fromField="fraction_changed" toNode="obj_7_heading" toField="set_fraction"/>
+    <ROUTE fromNode="obj_7_path" fromField="value_changed" toNode="obj_7_goat" toField="translation"/>
+    <ROUTE fromNode="obj_7_heading" fromField="value_changed" toNode="obj_7_goat" toField="rotation"/>
+    <TimeSensor DEF="obj_7_strideClock" cycleInterval="0.5" loop="true"/>
+    <PositionInterpolator DEF="obj_7_strideAnim" key="0 0.25 0.5 0.75 1" keyValue="0 0 0, 0 0.05 0, 0 0 0, 0 0.05 0, 0 0 0"/>
+    <ROUTE fromNode="obj_7_strideClock" fromField="fraction_changed" toNode="obj_7_strideAnim" toField="set_fraction"/>
+    <ROUTE fromNode="obj_7_strideAnim" fromField="value_changed" toNode="obj_7_stride" toField="translation"/>
+    <!-- owl: walks the square (path + heading + stride routed from one clock pair) -->
+    <Transform DEF="obj_8_owl">
+      <Transform DEF="obj_8_stride">
+        <Inline url='"./assets/owl.glb"'/>
+      </Transform>
+    </Transform>
+    <TimeSensor DEF="obj_8_walkClock" cycleInterval="96" loop="true"/>
+    <PositionInterpolator DEF="obj_8_path" key="0 0.0625 0.125 0.1875 0.25 0.3125 0.375 0.4375 0.5 0.5625 0.625 0.6875 0.75 0.8125 0.875 0.9375 1" keyValue="5.695 3.4 -16.02, -0.8684 3.4 -16.98, -7.299 3.4 -15.35, -12.62 3.4 -11.39, -16.02 3.4 -5.695, -16.98 3.4 0.8684, -15.35 3.4 7.299, -11.39 3.4 12.62, -5.695 3.4 16.02, 0.8684 3.4 16.98, 7.299 3.4 15.35, 12.62 3.4 11.39, 16.02 3.4 5.695, 16.98 3.4 -0.8684, 15.35 3.4 -7.299, 11.39 3.4 -12.62, 5.695 3.4 -16.02"/>
+    <OrientationInterpolator DEF="obj_8_heading" key="0 0.0625 0.125 0.1875 0.25 0.3125 0.375 0.4375 0.5 0.5625 0.625 0.6875 0.75 0.8125 0.875 0.9375 1" keyValue="0 1 0 -1.912, 0 1 0 -1.52, 0 1 0 -1.127, 0 1 0 -0.7343, 0 1 0 -0.3416, 0 1 0 0.05111, 0 1 0 0.4438, 0 1 0 0.8365, 0 1 0 1.229, 0 1 0 1.622, 0 1 0 2.015, 0 1 0 2.407, 0 1 0 2.8, 0 1 0 3.193, 0 1 0 3.585, 0 1 0 3.978, 0 1 0 4.371"/>
+    <ROUTE fromNode="obj_8_walkClock" fromField="fraction_changed" toNode="obj_8_path" toField="set_fraction"/>
+    <ROUTE fromNode="obj_8_walkClock" fromField="fraction_changed" toNode="obj_8_heading" toField="set_fraction"/>
+    <ROUTE fromNode="obj_8_path" fromField="value_changed" toNode="obj_8_owl" toField="translation"/>
+    <ROUTE fromNode="obj_8_heading" fromField="value_changed" toNode="obj_8_owl" toField="rotation"/>
+    <TimeSensor DEF="obj_8_strideClock" cycleInterval="0.85" loop="true"/>
+    <PositionInterpolator DEF="obj_8_strideAnim" key="0 0.25 0.5 0.75 1" keyValue="0 0 0, 0 0.06 0, 0 0 0, 0 0.06 0, 0 0 0"/>
+    <ROUTE fromNode="obj_8_strideClock" fromField="fraction_changed" toNode="obj_8_strideAnim" toField="set_fraction"/>
+    <ROUTE fromNode="obj_8_strideAnim" fromField="value_changed" toNode="obj_8_stride" toField="translation"/>
+    <Shape>
+      <Appearance><Material diffuseColor="0.55 0.53 0.5"/></Appearance>
+      <Transform translation="6 0.48 6"><Cylinder radius="1.15" height="0.95"/></Transform>
+    </Shape>
+    <Transform DEF="obj_16_ram" translation="6 0.95 6">
+      <Inline url='"./assets/ram.glb"'/>
+    </Transform>
+    <TimeSensor DEF="obj_16_conductClock" cycleInterval="3.4" loop="true"/>
+    <OrientationInterpolator DEF="obj_16_conduct" key="0 0.3 0.5 0.8 1" keyValue="0 1 0 -2.906, 0 1 0 -1.856, 0 1 0 -1.706, 0 1 0 -2.756, 0 1 0 -2.906"/>
+    <ROUTE fromNode="obj_16_conductClock" fromField="fraction_changed" toNode="obj_16_conduct" toField="set_fraction"/>
+    <ROUTE fromNode="obj_16_conduct" fromField="value_changed" toNode="obj_16_ram" toField="rotation"/>
+    <PointLight DEF="chestnutFire" color="1 0.55 0.2" intensity="1.3" attenuation="1 0.12 0.01" radius="20" location="-11 2.1 8"/>
+    <TimeSensor DEF="fireClock" cycleInterval="0.7" loop="true"/>
+    <ScalarInterpolator DEF="fireFlicker" key="0 0.22 0.45 0.7 1" keyValue="1.3 1.75 0.95 1.65 1.3"/>
+    <ROUTE fromNode="fireClock" fromField="fraction_changed" toNode="fireFlicker" toField="set_fraction"/>
+    <ROUTE fromNode="fireFlicker" fromField="value_changed" toNode="chestnutFire" toField="intensity"/>
+    <Transform DEF="steamPuff" translation="-11 2.0 8">
+      <Shape>
+        <Appearance><Material DEF="steamMat" diffuseColor="0.9 0.92 0.96" transparency="0.55"/></Appearance>
+        <Sphere radius="0.3"/>
+      </Shape>
+    </Transform>
+    <TimeSensor DEF="steamClock" cycleInterval="2.8" loop="true"/>
+    <PositionInterpolator DEF="steamRise" key="0 1" keyValue="0 0 0, 0.5 1.3 -0.3"/>
+    <ScalarInterpolator DEF="steamFade" key="0 1" keyValue="0.55 0.93"/>
+    <ROUTE fromNode="steamClock" fromField="fraction_changed" toNode="steamRise" toField="set_fraction"/>
+    <ROUTE fromNode="steamClock" fromField="fraction_changed" toNode="steamFade" toField="set_fraction"/>
+    <ROUTE fromNode="steamRise" fromField="value_changed" toNode="steamPuff" toField="translation"/>
+    <ROUTE fromNode="steamFade" fromField="value_changed" toNode="steamMat" toField="transparency"/>
+    <Transform translation="0 4 0">
+      <Sound direction="0 0 -1" intensity="0.55" minFront="1" minBack="1" maxFront="42" maxBack="42" spatialize="true">
+        <AudioClip description="Nordic choir loop by the tree" url='"./assets/sonican-nordic-choir-loop-633615.mp3"' loop="true"/>
+      </Sound>
+    </Transform>
+    <Transform translation="13.53 2.2 6.764">
+      <Sound direction="0 0 -1" intensity="0.5" minFront="1" minBack="1" maxFront="42" maxBack="42" spatialize="true">
+        <AudioClip description="Holiday swing at the saloon" url='"./assets/sonican-holiday-swing-upbeat-christmas-jazz-loop-645900.mp3"' loop="true"/>
+      </Sound>
+    </Transform>
+    <Transform translation="12.5 2.4 -9.5">
+      <Sound direction="0 0 -1" intensity="0.5" minFront="1" minBack="1" maxFront="42" maxBack="42" spatialize="true">
+        <AudioClip description="North Pole orchestra at the market" url='"./assets/cyberwave-orchestra-north-pole-magical-mysterious-christmas-music-loop-250748.mp3"' loop="true"/>
+      </Sound>
+    </Transform>
+  </Scene>
+</X3D>

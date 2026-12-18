@@ -1,0 +1,45 @@
+[package]
+name = "x3d-render"
+description = "A small wgpu (Vulkan/Metal/DX12) renderer for X3D scenes: windowed viewer and headless PNG renders."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "x3d-view"
+path = "src/main.rs"
+
+[dependencies]
+x3d-scene = { workspace = true, features = ["bytemuck"] }
+glam = { workspace = true }
+bytemuck = { workspace = true }
+wgpu = { workspace = true, features = ["naga-ir"] }
+pollster = { workspace = true }
+thiserror = { workspace = true }
+x3d-physics = { workspace = true }
+anyhow = { workspace = true }
+log = { workspace = true }
+env_logger = { workspace = true }
+clap = { workspace = true }
+image = { workspace = true }
+winit = { workspace = true, optional = true }
+# wgpu's own shader compiler: X3D ComposedShaders arrive as GLSL.
+naga = { version = "30", features = ["glsl-in", "wgsl-in"] }
+# Conformance receipts: expected values in, receipt out, scene hashes checked.
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+web-time = "1"
+
+[features]
+# 🦀 `cargo build --no-default-features` gives a headless-only renderer
+# (no windowing crates at all) — handy for CI and servers.
+default = ["window", "ecmascript"]
+window = ["dep:winit"]
+# Run ECMAScript Scripts (Boa, a JavaScript engine in pure Rust).
+ecmascript = ["x3d-scene/ecmascript"]
+
+[lints]
+workspace = true
