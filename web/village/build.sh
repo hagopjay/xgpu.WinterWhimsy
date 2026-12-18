@@ -3,7 +3,7 @@
 # (serve it with any HTTP server, e.g. `python3 -m http.server -d web/village/dist`).
 # Needs: rustup target add wasm32-unknown-unknown; wasm-bindgen 0.2.130 on PATH.
 #
-# Placeholder meshes are generated into dist/scenes/assets — files already there
+# village.x3d is the original scene. Placeholder meshes for all 70 Inlines are generated into dist/scenes/assets — files already there
 # (your real .glb/.mp3 assets) are kept, so dropping real assets in survives rebuilds.
 set -euo pipefail
 cd "$(dirname "$0")/../.."
@@ -16,5 +16,5 @@ mkdir -p "$out/pkg" "$out/scenes/assets"
 wasm-bindgen --target web --no-typescript --out-dir "$out/pkg" target/wasm32-unknown-unknown/web/x3d_web.wasm
 cp web/village/index.html web/sound.mjs "$out/"
 cp web/village/village.x3d "$out/scenes/"
-python3 web/village/tools/gen_placeholders.py "$out/scenes/assets"
+python3 web/village/tools/gen_assets.py web/village/village.x3d "$out/scenes/assets"
 ls -l "$out/pkg"
